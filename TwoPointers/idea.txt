@@ -1,0 +1,6 @@
+2Sum  → 0 fixed + 2 pointers
+3Sum  → 1 fixed + 2 pointers
+4Sum  → 2 fixed + 2 pointers
+
+//if the var is a indx -->i+1
+// if the var is a count/length no --i+1

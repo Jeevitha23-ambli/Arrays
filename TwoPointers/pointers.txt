@@ -1,0 +1,58 @@
+🔥 TWO POINTER – MASTER LIST
+🟢 LEVEL 1 (FOUNDATION – MUST BE FAST)
+Reverse an array ⭐
+Check palindrome (string/array) ⭐
+Valid palindrome (ignore symbols) ⭐
+Remove duplicates from sorted array ⭐
+Move all zeros to end ⭐
+
+⏱️ Time: O(n)
+
+🟡 LEVEL 2 (PAIR PROBLEMS – VERY IMPORTANT)
+Two Sum (sorted array) ⭐
+Pair with given sum
+Count pairs with sum < k
+Closest pair sum
+Triplet sum (basic 3Sum intro) ⭐
+
+⏱️ Time: O(n) / O(n²)
+
+🟠 LEVEL 3 (INTERVIEW CORE)
+Container with most water ⭐
+Trapping rain water ⭐
+Sort colors (Dutch National Flag) ⭐
+Squares of sorted array ⭐
+Remove element (in-place)
+
+⏱️ Time: O(n)
+
+🔴 LEVEL 4 (ADVANCED + SLIDING WINDOW ENTRY)
+3Sum (full problem) ⭐
+4Sum
+Subarray with sum = k (positive numbers) ⭐
+
+
+⏱️ Time: O(n) / O(n²)
+
+
+LEVEL 4 – TWO POINTERS (INTERVIEW LIST)
+
+1. 3Sum
+2. 4Sum
+3. Container With Most Water
+4. Trapping Rain Water
+
+5. Remove Duplicates from Sorted Array II
+6. Move Zeroes
+7. Remove Element (in-place)
+
+
+9. Merge Sorted Arrays (in-place)
+10. Intersection of Two Arrays
+
+
+13. Partition Array (<= pivot)
+
+
+15. Valid Palindrome
+16. Longest Palindromic Substring
